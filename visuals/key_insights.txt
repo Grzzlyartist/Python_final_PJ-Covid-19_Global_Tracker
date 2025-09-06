@@ -1,0 +1,23 @@
+COVID-19 ANALYSIS KEY INSIGHTS
+========================================
+Report generated on: 2025-09-06 14:48:40
+
+TOTAL CASES LEADERS:
+1. United States: 6,724,667 cases
+2. India: 5,308,014 cases
+3. Brazil: 4,495,183 cases
+4. South Africa: 657,627 cases
+5. United Kingdom: 385,936 cases
+6. Germany: 270,070 cases
+7. Kenya: 36,724 cases
+8. Malawi: 5,716 cases
+
+DEATH RATE COMPARISON:
+1. United Kingdom: 10.81%
+2. Germany: 3.47%
+3. Malawi: 3.13%
+4. Brazil: 3.02%
+5. United States: 2.95%
+6. South Africa: 2.41%
+7. Kenya: 1.76%
+8. India: 1.61%
