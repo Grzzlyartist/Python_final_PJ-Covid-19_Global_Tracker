@@ -53,7 +53,7 @@ This project analyzes COVID-19 data from **Our World in Data** to provide insigh
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/covid-19-tracker.git
+git clone https://github.com/Grzzlyartist/Python_final_PJ-Covid-19_Global_Tracker.git
 cd covid-19-tracker
 2. Create Virtual Environment
 bash
@@ -183,3 +183,4 @@ The analysis can be run daily to get the latest data. The script automatically d
 Last updated: December 2023
 Data source: Our World in Data COVID-19 Dataset
 ```
+
