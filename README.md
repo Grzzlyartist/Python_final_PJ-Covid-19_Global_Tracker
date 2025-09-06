@@ -98,7 +98,7 @@ Edit the countries list in covid_analysis.py:
 
 python
 countries = ['United States', 'India', 'Brazil', 'United Kingdom',
-             'Germany', 'Japan', 'Kenya', 'South Africa', 'Australia']
+             'Germany', 'Malawi', 'Kenya', 'South Africa', 'Australia']
 Generate Specific Visualizations
 The script automatically creates:
 
@@ -183,4 +183,5 @@ The analysis can be run daily to get the latest data. The script automatically d
 Last updated: December 2023
 Data source: Our World in Data COVID-19 Dataset
 ```
+
 
